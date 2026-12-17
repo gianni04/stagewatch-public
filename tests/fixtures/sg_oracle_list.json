@@ -1,0 +1,73 @@
+{
+ "items": [
+  {
+   "SiteNumber": "CX_1",
+   "TotalJobsCount": 9,
+   "requisitionList": [
+    {
+     "Id": "1375",
+     "Title": "Stage - Conseil Marche des Particuliers",
+     "PostedDate": "2026-12-08",
+     "PrimaryLocationCountry": "FR",
+     "PrimaryLocation": "Rouen, Normandie, France"
+    },
+    {
+     "Id": "1281",
+     "Title": "STAGE BANQUIER PATRIMONIAL",
+     "PostedDate": "2026-12-07",
+     "PrimaryLocationCountry": "FR",
+     "PrimaryLocation": "Caen, Normandie, France"
+    },
+    {
+     "Id": "391",
+     "Title": "Chargé de Mission - Risk Market Activities",
+     "PostedDate": "2026-12-03",
+     "PrimaryLocationCountry": "FR",
+     "PrimaryLocation": "Paris La Defense, Ile-de-France, France"
+    },
+    {
+     "Id": "1095",
+     "Title": "CDD conseiller clientele essentiel",
+     "PostedDate": "2026-12-07",
+     "PrimaryLocationCountry": "FR",
+     "PrimaryLocation": "Venelles, Provence-Alpes-Cote d'Azur, France"
+    },
+    {
+     "Id": "12",
+     "Title": "Stage - Juriste en Droit Social",
+     "PostedDate": "2026-12-07",
+     "PrimaryLocationCountry": "FR",
+     "PrimaryLocation": "Schiltigheim, Grand Est, France"
+    },
+    {
+     "Id": "324",
+     "Title": "PMO du Programme International Governance & Risk Management",
+     "PostedDate": "2026-11-26",
+     "PrimaryLocationCountry": "FR",
+     "PrimaryLocation": "Puteaux, Ile-de-France, France"
+    },
+    {
+     "Id": "9",
+     "Title": "Chargé de Transformation & Intelligence Artificielle",
+     "PostedDate": "2026-12-04",
+     "PrimaryLocationCountry": "FR",
+     "PrimaryLocation": "Puteaux, Ile-de-France, France"
+    },
+    {
+     "Id": "426",
+     "Title": "Specialist Systems Engineer",
+     "PostedDate": "2026-12-09",
+     "PrimaryLocationCountry": "IN",
+     "PrimaryLocation": "Bangalore, Karnataka, India"
+    },
+    {
+     "Id": "501",
+     "Title": "Trainee IT PMO with french",
+     "PostedDate": "2026-11-27",
+     "PrimaryLocationCountry": "RO",
+     "PrimaryLocation": "Bucuresti, Romania"
+    }
+   ]
+  }
+ ]
+}

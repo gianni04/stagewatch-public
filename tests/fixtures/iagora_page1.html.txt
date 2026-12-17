@@ -1,0 +1,66 @@
+<html><body><div class="pager-text"><b>1 – 50</b> of 151</div><div id="offer-list"><div class="listings-row" id="listings-row-6320706"><div class="listings-inner">
+<img alt="" class="flag" height="11" src="/images/itravel/flags/flag_lu.gif" width="23"/>
+<button aria-label="Save offer" aria-pressed="false" class="heart heart-active halo btn-bare" data-ad-id="6320706" type="button">
+<img alt="" src="/images/work/heart.svg"/>
+</button>
+<div class="ellipse feat mid16"><a href="https://www.iagora.com/work/en/offer/internship-luxembourg-finance/6320706">Internship in Group Systems Services (GSS) - Support processes &amp; Tasks Automa...</a></div>
+<div class="line2">
+<div class="ellipse feat"><span class="dark bold">Company not shown</span> | Luxembourg
+			<span class="b4-tags">|</span>
+<span class="tags">Internship, Finance, English</span>
+</div>
+</div>
+<div class="snip clearfix">“RTL Group internship in Luxembourg within Applications Global Support (AGS), supporting finance applications like SAP. The intern will identify, design, develop and document process automation using Microsoft Power Platform (Power Automate, Power BI, Power Apps). Requires enrollment in a Bachelor's or Master's degree in IT, Finance or Business, fluent English, and interest in AI, machine learning and automation.”</div>
+</div></div><div class="listings-row" id="listings-row-6684451"><div class="listings-inner">
+<img alt="" class="flag" height="11" src="/images/itravel/flags/flag_lu.gif" width="23"/>
+<button aria-label="Save offer" aria-pressed="false" class="heart heart-active halo btn-bare" data-ad-id="6684451" type="button">
+<img alt="" src="/images/work/heart.svg"/>
+</button>
+<div class="ellipse feat mid16"><a href="https://www.iagora.com/work/en/offer/internship-luxembourg-finance/6684451">INTERNSHIP - Commercial Support</a></div>
+<div class="line2">
+<div class="ellipse feat"><span class="dark bold">Company not shown</span> | Luxembourg
+			<span class="b4-tags">|</span>
+<span class="tags">Internship, Finance, English, French</span>
+</div>
+</div>
+<div class="snip clearfix">“Six-month internship starting January 2027 at (COMPANY NAME) Luxembourg's Private Banking Department. The Commercial Support Intern will assist Private Bankers with client relationship management, reporting, data analysis, pipeline management, and credit file monitoring. Requires an internship agreement (convention de stage), current Bachelor's or Master's studies in Finance, Economics, Business, or Law, and fluency in French and English. On-site in Luxembourg.”</div>
+</div></div><div class="listings-row" id="listings-row-6693134"><div class="listings-inner">
+<img alt="" class="flag" height="11" src="/images/itravel/flags/flag_lu.gif" width="23"/>
+<button aria-label="Save offer" aria-pressed="false" class="heart heart-active halo btn-bare" data-ad-id="6693134" type="button">
+<img alt="" src="/images/work/heart.svg"/>
+</button>
+<div class="ellipse feat mid16"><a href="https://www.iagora.com/work/en/offer/internship-luxembourg-engineering/6693134">Business Intel Engineer</a></div>
+<div class="line2">
+<div class="ellipse feat"><span class="dark bold">Company not shown</span> | Luxembourg
+			<span class="b4-tags">|</span>
+<span class="tags">Internship, Engineering, English</span>
+</div>
+</div>
+<div class="snip clearfix">“(COMPANY NAME) internship in Luxembourg for a Business Intelligence Engineer. Ambitious students or recent graduates (within 24 months) in computer science, engineering or IT. Requires advanced SQL, Excel, scripting languages (Python, Java, R) and BI tools like Tableau or AWS QuickSight. Develop analytical solutions, reporting and automated metrics impacting millions of customers. Equal opportunities employer with mentorship and career growth.”</div>
+</div></div><div class="listings-row" id="listings-row-6999999"><div class="listings-inner">
+<img alt="" class="flag" height="11" src="/images/itravel/flags/flag_lu.gif" width="23"/>
+<button aria-label="Save offer" aria-pressed="false" class="heart heart-active halo btn-bare" data-ad-id="6693134" type="button">
+<img alt="" src="/images/work/heart.svg"/>
+</button>
+<div class="ellipse feat mid16"><a href="https://www.iagora.com/work/en/offer/job-luxembourg-engineering/6999999">Business Intel Engineer</a></div>
+<div class="line2">
+<div class="ellipse feat"><span class="dark bold">Company not shown</span> | Luxembourg
+			<span class="b4-tags">|</span>
+<span class="tags">Internship, Engineering, English</span>
+</div>
+</div>
+<div class="snip clearfix">“(COMPANY NAME) internship in Luxembourg for a Business Intelligence Engineer. Ambitious students or recent graduates (within 24 months) in computer science, engineering or IT. Requires advanced SQL, Excel, scripting languages (Python, Java, R) and BI tools like Tableau or AWS QuickSight. Develop analytical solutions, reporting and automated metrics impacting millions of customers. Equal opportunities employer with mentorship and career growth.”</div>
+</div></div><div class="listings-row" id="listings-row-6888888"><div class="listings-inner">
+<img alt="" class="flag" height="11" src="/images/itravel/flags/flag_lu.gif" width="23"/>
+<button aria-label="Save offer" aria-pressed="false" class="heart heart-active halo btn-bare" data-ad-id="6684451" type="button">
+<img alt="" src="/images/work/heart.svg"/>
+</button>
+<div class="ellipse feat mid16"><a href="https://www.iagora.com/work/en/offer/internship-luxembourg-finance/6888888">INTERNSHIP - Commercial Support</a></div>
+<div class="line2">
+<div class="ellipse feat"><span class="dark bold">Acme Bank SA</span> | Luxembourg
+			<span class="b4-tags">|</span>
+<span class="tags">Internship, Finance, English, French</span>
+</div>
+</div>
+<div class="snip clearfix">“Six-month internship starting January 2027 at (COMPANY NAME) Luxembourg's Private Banking Department. The Commercial Support Intern will assist Private Bankers with client relationship management, reporting, data analysis, pipeline management, and credit file monitoring. Requires an internship agreement (convention de stage), current Bachelor's or Master's studies in Finance, Economics, Business, or Law, and fluency in French and English. On-site in Luxembourg.”</div>
+</div></div></div></body></html>

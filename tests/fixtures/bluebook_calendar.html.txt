@@ -1,0 +1,26 @@
+<html><body><main>ed-item__heading" class="ecl-u-mb-l">
+  
+    
+      <article dir="ltr">
+
+  
+    
+
+  
+  <div>
+    <div class="ecl"><div class="ecl-table-responsive"><table class="ecl-table ecl-table--simple ecl-table--zebra"><thead class="ecl-table__head"><tr class="ecl-table__row"><th class="ecl-table__header"><h2>MARCH 2027</h2></th><th class="ecl-table__header"><h2>OCTOBER 2027</h2></th></tr></thead><tbody class="ecl-table__body"><tr class="ecl-table__row"><td class="ecl-table__cell" data-ecl-table-header="MARCH 2027"><h3>Applications</h3><p>From <strong>22 July 2026</strong>, 10:00&nbsp;a.m.&nbsp;(Brussels time)</p><p>To <strong>4 September 2026</strong>, 10:00&nbsp;a.m.&nbsp;(Brussels time)</p><p><mark class="custom-highlight-marker-ecl">You can submit only <strong>one application per session</strong> and per type of traineeship, </mark><a href="/available-traineeship-strands_en"><mark class="custom-highlight-marker-ecl">administrative (ADMIN UG or ADMIN VET) or translation (DGT)</mark></a><mark class="custom-highlight-marker-ecl">.</mark></p><p><a href="https://ec-stages.gestmax.eu/home/index/lang/en_US" class="ecl-link ecl-link--icon ecl-link ecl-link--primary-highlight"><span class="ecl-link__label">Apply or check your account</span><span class="wt-icon-phosphor--arrow-square-out ecl-icon ecl-icon--xs ecl-link__icon ecl-icon-phosphor--arrow-square-out"></span></a></p></td><td class="ecl-table__cell" data-ecl-table-header="OCTOBER 2027"><h3>Applications</h3><p>From <strong>15 February 2027</strong>, 10:00&nbsp;a.m.&nbsp;(Brussels time)</p><p>To <strong>12</strong>&nbsp;<strong>March&nbsp;2027</strong>, 10:00&nbsp;a.m.&nbsp;(Brussels time)</p><p><mark class="custom-highlight-marker-ecl">You can submit only <strong>one application per session</strong> and per type of traineeship, </mark><a href="/available-traineeship-strands_en"><mark class="custom-highlight-marker-ecl">administrative (ADMIN UG or ADMIN VET) or translation (DGT)</mark></a><mark class="custom-highlight-marker-ecl">.</mark></p><p><a href="https://ec-stages.gestmax.eu/home/index/lang/en_US" class="ecl-link ecl-link--icon ecl-link ecl-link--primary-highlight"><span class="ecl-link__label">Apply or check your account</span><span class="wt-icon-phosphor--arrow-square-out ecl-icon ecl-icon--xs ecl-link__icon ecl-icon-phosphor--arrow-square-out"></span></a></p></td></tr><tr class="ecl-table__row"><td class="ecl-table__cell" data-ecl-table-header="MARCH 2027"><h3>Preselection</h3><p>September - October</p></td><td class="ecl-table__cell" data-ecl-table-header="OCTOBER 2027"><h3>Preselection</h3><p>April - May</p></td></tr><tr class="ecl-table__row"><td class="ecl-table__cell" data-ecl-table-header="MARCH 2027"><h3>Selection</h3><p>November- December</p></td><td class="ecl-table__cell" data-ecl-table-header="OCTOBER 2027"><h3>Selection</h3><p>June - July</p></td></tr><tr class="ecl-table__row"><td class="ecl-table__cell" data-ecl-table-header="MARCH 2027"><h3>Traineeship</h3><p>1 March 2027&nbsp;- 31 July 2027</p></td><td class="ecl-table__cell" data-ecl-table-header="OCTOBER 2027"><h3>Traineeship</h3><p>1 October 2027 - 29&nbsp;February 2028</p></td></tr></tbody></table></div><p>&nbsp;</p></div>
+            <div class="related-links">
+          <h2 class="ecl-u-type-heading-2">Related links</h2>
+              <div class="ecl-list">
+                  
+  
+    
+                
+
+<div
+  class="ecl-layout-wrapper ecl-layout-wrapper--col-4"
+    
+><div class="ecl-layout-wrapper__grid"><div class="ecl-layout-wrapper__container"><div class="ecl-layout-wrapper__content"><div class="ecl-layout-item ecl-layout-item--1"><div class="contextual-region"><article
+  class="ecl-card"
+  
+></main></body></html>

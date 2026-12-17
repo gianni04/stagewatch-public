@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><title>Stages student.lu (extrait de test, 2026-12-08)</title></head><body>
+<div class="layout_logo offer">
+<div class="image">
+
+</div>
+<div class="headline">
+<a href="https://student.lu/fr/emploi/autres-emplois-dans-le-domaine-de-la-sante-et-du-social/stagiaires-2027-3372-leudelange" rel='"noopener"' target='"_blank"' title="Accéder à l'offre d'emploi : Stagiaires 2027">Stagiaires 2027</a>
+</div>
+<div class="job-info">
+<div class="subheadline">
+                        Lalux Assurances
+                    </div>
+<span class="city region">
+                                                                                                        Leudelange                            </span>
+<span class="item-age">05.12.2026</span>
+</div>
+<div class="meta">
+<span class="type"><span class="type type-id-10">Stage volontaire</span></span>
+</div>
+<div class="jobs-list-action-wrapper">
+<button class="jobs-add-bookmark" data-jobid="171" data-module-id="64" data-type="job" title="enregistrer">enregistrer <span class="count">3</span></button>
+</div>
+</div>
+<div class="layout_logo offer">
+<div class="image">
+
+</div>
+<div class="headline">
+<a href="https://student.lu/fr/emploi/it/stagiaire-analytics-engineer-business-intelligence-l-2449-luxembourg" rel='"noopener"' target='"_blank"' title="Accéder à l'offre d'emploi : Stagiaire Analytics Engineer - Business Intelligence">Stagiaire Analytics Engineer - Business Intelligence</a>
+</div>
+<div class="job-info">
+<div class="subheadline">
+                        Banque de Luxembourg
+                    </div>
+<span class="city region">
+                                                                                                        Luxembourg                            </span>
+<span class="item-age">04.12.2026</span>
+</div>
+<div class="meta">
+<span class="type"><span class="type type-id-9">Stage obligatoire</span><span class="type type-id-8 jobtype-freelance">Temps plein</span></span>
+</div>
+<div class="jobs-list-action-wrapper">
+<button class="jobs-add-bookmark" data-jobid="497" data-module-id="64" data-type="job" title="enregistrer">enregistrer <span class="count">2</span></button>
+</div>
+</div>
+<div class="layout_logo offer">
+<div class="image">
+
+</div>
+<div class="headline">
+<a href="https://student.lu/fr/emploi/charge-e-rh/internship-payment-investigations-officer-m-f-luxembourg" rel='"noopener"' target='"_blank"' title="Accéder à l'offre d'emploi : Internship-Payment Investigations Officer (M/F)">Internship-Payment Investigations Officer (M/F)</a>
+</div>
+<div class="job-info">
+<div class="subheadline">
+                        Banque International à Luxembourg
+                    </div>
+<span class="city region">
+                                                                                                        Luxembourg                            </span>
+<span class="item-age">03.12.2026</span>
+</div>
+<div class="meta">
+<span class="type"><span class="type type-id-9">Stage obligatoire</span></span>
+</div>
+<div class="jobs-list-action-wrapper">
+<button class="jobs-add-bookmark" data-jobid="492" data-module-id="64" data-type="job" title="enregistrer">enregistrer <span class="count">4</span></button>
+</div>
+</div>
+<div class="layout_logo offer">
+<div class="image">
+
+</div>
+<div class="headline">
+<a href="https://student.lu/fr/emploi/it/stagiaire-it-account-project-management-l-2449-luxembourg" rel='"noopener"' target='"_blank"' title="Accéder à l'offre d'emploi : Stagiaire – IT Account &amp; Project Management">Stagiaire – IT Account &amp; Project Management</a>
+</div>
+<div class="job-info">
+<div class="subheadline">
+                        Banque de Luxembourg
+                    </div>
+<span class="city region">
+                                                                                                        Luxembourg                            </span>
+<span class="item-age">03.12.2026</span>
+</div>
+<div class="meta">
+<span class="type"><span class="type type-id-9">Stage obligatoire</span><span class="type type-id-10">Stage volontaire</span><span class="type type-id-8 jobtype-freelance">Temps plein</span></span>
+</div>
+<div class="jobs-list-action-wrapper">
+<button class="jobs-add-bookmark" data-jobid="7" data-module-id="64" data-type="job" title="enregistrer">enregistrer</button>
+</div>
+</div>
+<div class="layout_logo offer">
+<div class="image">
+
+</div>
+<div class="headline">
+<a href="https://student.lu/fr/emploi/it/stagiaire-information-security-officer-copy-l-3372-leudelange-2" rel='"noopener"' target='"_blank"' title="Accéder à l'offre d'emploi : Stagiaire - Innovation (Intelligence Artificielle)">Stagiaire - Innovation (Intelligence Artificielle)</a>
+</div>
+<div class="job-info">
+<div class="subheadline">
+                        Lalux Assurances
+                    </div>
+<span class="city region">
+                                                                                                        Leudelange                            </span>
+<span class="item-age">07.12.2026</span>
+</div>
+<div class="meta">
+<span class="type"><span class="type type-id-9">Stage obligatoire</span><span class="type type-id-10">Stage volontaire</span><span class="type type-id-8 jobtype-freelance">Temps plein</span></span>
+</div>
+<div class="jobs-list-action-wrapper">
+<button class="jobs-add-bookmark" data-jobid="51" data-module-id="64" data-type="job" title="enregistrer">enregistrer <span class="count">1</span></button>
+</div>
+</div>
+<nav class="pagination block"><p>Page 1 de 7</p></nav></body></html>

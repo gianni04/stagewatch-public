@@ -1,0 +1,728 @@
+<div data-total-results="20" data-total-pages="2" data-current-page="1"></div>
+<ul id="search-results-jobs" class="search-results-list__list" data-results-count="19">
+
+
+
+                        <li class=" search-results-list__item">
+
+                            <div class="search-results-list__content">
+
+                                <h3 class="search-results-list__job-title headline2">
+
+                                    <a class="search-results-list__job-link" href="/en/job/luxembourg/legal-internship-september-to-december-2027/3392/47622690560" data-job-id="47622690560" id="job-47622690560">Legal Internship - September to december 2027</a>
+
+                                </h3>
+
+
+
+                                <ul class="search-results-list__job-info-list">
+
+                                  
+
+                                  
+
+                                        <li class="search-results-list__job-info job-location">Luxembourg, Luxembourg</li>
+
+                                    
+
+                                        <li class="search-results-list__job-info brand-name">A&amp;O Shearman</li>
+
+
+
+                                    
+
+                                    
+
+                                </ul>
+
+                            </div>
+
+
+
+                                <div class="search-results-list__saved-job-container">
+
+                                    <button type="button" class="js-save-job-btn search-results-list__save-job-btn" data-job-id="47622690560" data-org-id="3392" aria-describedby="job-47622690560">
+
+                                        <span class="search-results-list__save-job-txt sr-only">Save job</span>
+
+                                    </button>
+
+                                </div>
+
+                        </li>
+
+                        <li class=" search-results-list__item">
+
+                            <div class="search-results-list__content">
+
+                                <h3 class="search-results-list__job-title headline2">
+
+                                    <a class="search-results-list__job-link" href="/en/job/luxembourg/legal-internship-employment-droit-du-travail-april-to-july-2027/3392/47566513024" data-job-id="47566513024" id="job-47566513024">Legal internship - Employment / Droit du Travail - April to July 2027</a>
+
+                                </h3>
+
+
+
+                                <ul class="search-results-list__job-info-list">
+
+                                  
+
+                                  
+
+                                        <li class="search-results-list__job-info job-location">Luxembourg, Luxembourg</li>
+
+                                    
+
+                                        <li class="search-results-list__job-info brand-name">A&amp;O Shearman</li>
+
+
+
+                                    
+
+                                    
+
+                                </ul>
+
+                            </div>
+
+
+
+                                <div class="search-results-list__saved-job-container">
+
+                                    <button type="button" class="js-save-job-btn search-results-list__save-job-btn" data-job-id="47566513024" data-org-id="3392" aria-describedby="job-47566513024">
+
+                                        <span class="search-results-list__save-job-txt sr-only">Save job</span>
+
+                                    </button>
+
+                                </div>
+
+                        </li>
+
+                        <li class=" search-results-list__item">
+
+                            <div class="search-results-list__content">
+
+                                <h3 class="search-results-list__job-title headline2">
+
+                                    <a class="search-results-list__job-link" href="/en/job/luxembourg/legal-internship-real-estate-april-to-july-2027/3392/47483281792" data-job-id="47483281792" id="job-47483281792">Legal internship - Real Estate - April to July 2027</a>
+
+                                </h3>
+
+
+
+                                <ul class="search-results-list__job-info-list">
+
+                                  
+
+                                  
+
+                                        <li class="search-results-list__job-info job-location">Luxembourg, Luxembourg</li>
+
+                                    
+
+                                        <li class="search-results-list__job-info brand-name">A&amp;O Shearman</li>
+
+
+
+                                    
+
+                                    
+
+                                </ul>
+
+                            </div>
+
+
+
+                                <div class="search-results-list__saved-job-container">
+
+                                    <button type="button" class="js-save-job-btn search-results-list__save-job-btn" data-job-id="47483281792" data-org-id="3392" aria-describedby="job-47483281792">
+
+                                        <span class="search-results-list__save-job-txt sr-only">Save job</span>
+
+                                    </button>
+
+                                </div>
+
+                        </li>
+
+                        <li class=" search-results-list__item">
+
+                            <div class="search-results-list__content">
+
+                                <h3 class="search-results-list__job-title headline2">
+
+                                    <a class="search-results-list__job-link" href="/en/job/luxembourg/billing-officer/3392/47465150336" data-job-id="47465150336" id="job-47465150336">Billing Officer</a>
+
+                                </h3>
+
+
+
+                                <ul class="search-results-list__job-info-list">
+
+                                  
+
+                                  
+
+                                        <li class="search-results-list__job-info job-location">Luxembourg, Luxembourg</li>
+
+                                    
+
+                                        <li class="search-results-list__job-info brand-name">A&amp;O Shearman</li>
+
+
+
+                                    
+
+                                    
+
+                                </ul>
+
+                            </div>
+
+
+
+                                <div class="search-results-list__saved-job-container">
+
+                                    <button type="button" class="js-save-job-btn search-results-list__save-job-btn" data-job-id="47465150336" data-org-id="3392" aria-describedby="job-47465150336">
+
+                                        <span class="search-results-list__save-job-txt sr-only">Save job</span>
+
+                                    </button>
+
+                                </div>
+
+                        </li>
+
+                        <li class=" search-results-list__item">
+
+                            <div class="search-results-list__content">
+
+                                <h3 class="search-results-list__job-title headline2">
+
+                                    <a class="search-results-list__job-link" href="/en/job/luxembourg/legal-internship-digital-data-ip-and-tech-second-semester-2027/3392/47436947264" data-job-id="47436947264" id="job-47436947264">Legal Internship &#x2013; Digital, Data, IP &amp; Tech. - Second semester 2027</a>
+
+                                </h3>
+
+
+
+                                <ul class="search-results-list__job-info-list">
+
+                                  
+
+                                  
+
+                                        <li class="search-results-list__job-info job-location">Luxembourg, Luxembourg</li>
+
+                                    
+
+                                        <li class="search-results-list__job-info brand-name">A&amp;O Shearman</li>
+
+
+
+                                    
+
+                                    
+
+                                </ul>
+
+                            </div>
+
+
+
+                                <div class="search-results-list__saved-job-container">
+
+                                    <button type="button" class="js-save-job-btn search-results-list__save-job-btn" data-job-id="47436947264" data-org-id="3392" aria-describedby="job-47436947264">
+
+                                        <span class="search-results-list__save-job-txt sr-only">Save job</span>
+
+                                    </button>
+
+                                </div>
+
+                        </li>
+
+                        <li class="hide show-more-item search-results-list__item">
+
+                            <div class="search-results-list__content">
+
+                                <h3 class="search-results-list__job-title headline2">
+
+                                    <a class="search-results-list__job-link" href="/en/job/luxembourg/isip-job-fair-2027-a-and-o-shearman-luxembourg/3392/47426717312" data-job-id="47426717312" id="job-47426717312">ISIP Job Fair 2027 - A&amp;O Shearman Luxembourg</a>
+
+                                </h3>
+
+
+
+                                <ul class="search-results-list__job-info-list">
+
+                                  
+
+                                  
+
+                                            <li class="search-results-list__job-info job-location">Multiple locations</li>
+
+                                    
+
+                                        <li class="search-results-list__job-info brand-name">A&amp;O Shearman</li>
+
+
+
+                                    
+
+                                    
+
+                                </ul>
+
+                            </div>
+
+
+
+                                <div class="search-results-list__saved-job-container">
+
+                                    <button type="button" class="js-save-job-btn search-results-list__save-job-btn" data-job-id="47426717312" data-org-id="3392" aria-describedby="job-47426717312">
+
+                                        <span class="search-results-list__save-job-txt sr-only">Save job</span>
+
+                                    </button>
+
+                                </div>
+
+                        </li>
+
+                        <li class="hide show-more-item search-results-list__item">
+
+                            <div class="search-results-list__content">
+
+                                <h3 class="search-results-list__job-title headline2">
+
+                                    <a class="search-results-list__job-link" href="/en/job/luxembourg/legal-internship-real-estate-january-to-june-2027/3392/46112512320" data-job-id="46112512320" id="job-46112512320">Legal internship - Real Estate - January to June 2027</a>
+
+                                </h3>
+
+
+
+                                <ul class="search-results-list__job-info-list">
+
+                                  
+
+                                  
+
+                                        <li class="search-results-list__job-info job-location">Luxembourg, Luxembourg</li>
+
+                                    
+
+                                        <li class="search-results-list__job-info brand-name">A&amp;O Shearman</li>
+
+
+
+                                    
+
+                                    
+
+                                </ul>
+
+                            </div>
+
+
+
+                                <div class="search-results-list__saved-job-container">
+
+                                    <button type="button" class="js-save-job-btn search-results-list__save-job-btn" data-job-id="46112512320" data-org-id="3392" aria-describedby="job-46112512320">
+
+                                        <span class="search-results-list__save-job-txt sr-only">Save job</span>
+
+                                    </button>
+
+                                </div>
+
+                        </li>
+
+                        <li class="hide show-more-item search-results-list__item">
+
+                            <div class="search-results-list__content">
+
+                                <h3 class="search-results-list__job-title headline2">
+
+                                    <a class="search-results-list__job-link" href="/en/job/luxembourg/legal-internship-tax-first-semester-2027/3392/46643146240" data-job-id="46643146240" id="job-46643146240">Legal internship - Tax - First semester 2027</a>
+
+                                </h3>
+
+
+
+                                <ul class="search-results-list__job-info-list">
+
+                                  
+
+                                  
+
+                                        <li class="search-results-list__job-info job-location">Luxembourg, Luxembourg</li>
+
+                                    
+
+                                        <li class="search-results-list__job-info brand-name">A&amp;O Shearman</li>
+
+
+
+                                    
+
+                                    
+
+                                </ul>
+
+                            </div>
+
+
+
+                                <div class="search-results-list__saved-job-container">
+
+                                    <button type="button" class="js-save-job-btn search-results-list__save-job-btn" data-job-id="46643146240" data-org-id="3392" aria-describedby="job-46643146240">
+
+                                        <span class="search-results-list__save-job-txt sr-only">Save job</span>
+
+                                    </button>
+
+                                </div>
+
+                        </li>
+
+                        <li class="hide show-more-item search-results-list__item">
+
+                            <div class="search-results-list__content">
+
+                                <h3 class="search-results-list__job-title headline2">
+
+                                    <a class="search-results-list__job-link" href="/en/job/luxembourg/legal-internship-first-semester-2028/3392/46400622592" data-job-id="46400622592" id="job-46400622592">Legal Internship - First semester 2028</a>
+
+                                </h3>
+
+
+
+                                <ul class="search-results-list__job-info-list">
+
+                                  
+
+                                  
+
+                                        <li class="search-results-list__job-info job-location">Luxembourg, Luxembourg</li>
+
+                                    
+
+                                        <li class="search-results-list__job-info brand-name">A&amp;O Shearman</li>
+
+
+
+                                    
+
+                                    
+
+                                </ul>
+
+                            </div>
+
+
+
+                                <div class="search-results-list__saved-job-container">
+
+                                    <button type="button" class="js-save-job-btn search-results-list__save-job-btn" data-job-id="46400622592" data-org-id="3392" aria-describedby="job-46400622592">
+
+                                        <span class="search-results-list__save-job-txt sr-only">Save job</span>
+
+                                    </button>
+
+                                </div>
+
+                        </li>
+
+                        <li class="hide show-more-item search-results-list__item">
+
+                            <div class="search-results-list__content">
+
+                                <h3 class="search-results-list__job-title headline2">
+
+                                    <a class="search-results-list__job-link" href="/en/job/luxembourg/legal-intern-financial-services-regulatory-second-semester-2027/3392/46165285632" data-job-id="46165285632" id="job-46165285632">Legal intern - Financial Services Regulatory - Second Semester 2027</a>
+
+                                </h3>
+
+
+
+                                <ul class="search-results-list__job-info-list">
+
+                                  
+
+                                  
+
+                                            <li class="search-results-list__job-info job-location">Multiple locations</li>
+
+                                    
+
+                                        <li class="search-results-list__job-info brand-name">A&amp;O Shearman</li>
+
+
+
+                                    
+
+                                    
+
+                                </ul>
+
+                            </div>
+
+
+
+                                <div class="search-results-list__saved-job-container">
+
+                                    <button type="button" class="js-save-job-btn search-results-list__save-job-btn" data-job-id="46165285632" data-org-id="3392" aria-describedby="job-46165285632">
+
+                                        <span class="search-results-list__save-job-txt sr-only">Save job</span>
+
+                                    </button>
+
+                                </div>
+
+                        </li>
+
+                        <li class="hide show-more-item search-results-list__item">
+
+                            <div class="search-results-list__content">
+
+                                <h3 class="search-results-list__job-title headline2">
+
+                                    <a class="search-results-list__job-link" href="/en/job/luxembourg/legal-intern-litigation-and-investigations-second-semester-2027/3392/46165285568" data-job-id="46165285568" id="job-46165285568">Legal intern - Litigation and investigations - Second semester 2027</a>
+
+                                </h3>
+
+
+
+                                <ul class="search-results-list__job-info-list">
+
+                                  
+
+                                  
+
+                                        <li class="search-results-list__job-info job-location">Luxembourg, Luxembourg</li>
+
+                                    
+
+                                        <li class="search-results-list__job-info brand-name">A&amp;O Shearman</li>
+
+
+
+                                    
+
+                                    
+
+                                </ul>
+
+                            </div>
+
+
+
+                                <div class="search-results-list__saved-job-container">
+
+                                    <button type="button" class="js-save-job-btn search-results-list__save-job-btn" data-job-id="46165285568" data-org-id="3392" aria-describedby="job-46165285568">
+
+                                        <span class="search-results-list__save-job-txt sr-only">Save job</span>
+
+                                    </button>
+
+                                </div>
+
+                        </li>
+
+                        <li class="hide show-more-item search-results-list__item">
+
+                            <div class="search-results-list__content">
+
+                                <h3 class="search-results-list__job-title headline2">
+
+                                    <a class="search-results-list__job-link" href="/en/job/luxembourg/legal-internship-corporate-m-and-a-july-to-december-2027/3392/45854173696" data-job-id="45854173696" id="job-45854173696">Legal internship - Corporate M&amp;A - July to December 2027</a>
+
+                                </h3>
+
+
+
+                                <ul class="search-results-list__job-info-list">
+
+                                  
+
+                                  
+
+                                        <li class="search-results-list__job-info job-location">Luxembourg, Luxembourg</li>
+
+                                    
+
+                                        <li class="search-results-list__job-info brand-name">A&amp;O Shearman</li>
+
+
+
+                                    
+
+                                    
+
+                                </ul>
+
+                            </div>
+
+
+
+                                <div class="search-results-list__saved-job-container">
+
+                                    <button type="button" class="js-save-job-btn search-results-list__save-job-btn" data-job-id="45854173696" data-org-id="3392" aria-describedby="job-45854173696">
+
+                                        <span class="search-results-list__save-job-txt sr-only">Save job</span>
+
+                                    </button>
+
+                                </div>
+
+                        </li>
+
+                        <li class="hide show-more-item search-results-list__item">
+
+                            <div class="search-results-list__content">
+
+                                <h3 class="search-results-list__job-title headline2">
+
+                                    <a class="search-results-list__job-link" href="/en/job/luxembourg/legal-internship-global-financial-markets-second-semester-2027/3392/45849218880" data-job-id="45849218880" id="job-45849218880">Legal internship - Global Financial Markets - Second semester 2027</a>
+
+                                </h3>
+
+
+
+                                <ul class="search-results-list__job-info-list">
+
+                                  
+
+                                  
+
+                                        <li class="search-results-list__job-info job-location">Luxembourg, Luxembourg</li>
+
+                                    
+
+                                        <li class="search-results-list__job-info brand-name">A&amp;O Shearman</li>
+
+
+
+                                    
+
+                                    
+
+                                </ul>
+
+                            </div>
+
+
+
+                                <div class="search-results-list__saved-job-container">
+
+                                    <button type="button" class="js-save-job-btn search-results-list__save-job-btn" data-job-id="45849218880" data-org-id="3392" aria-describedby="job-45849218880">
+
+                                        <span class="search-results-list__save-job-txt sr-only">Save job</span>
+
+                                    </button>
+
+                                </div>
+
+                        </li>
+
+                        <li class="hide show-more-item search-results-list__item">
+
+                            <div class="search-results-list__content">
+
+                                <h3 class="search-results-list__job-title headline2">
+
+                                    <a class="search-results-list__job-link" href="/en/job/luxembourg/winter-legal-internship-january-to-march-2027/3392/44657590080" data-job-id="44657590080" id="job-44657590080">Winter legal internship - January to march 2027</a>
+
+                                </h3>
+
+
+
+                                <ul class="search-results-list__job-info-list">
+
+                                  
+
+                                  
+
+                                        <li class="search-results-list__job-info job-location">Luxembourg, Luxembourg</li>
+
+                                    
+
+                                        <li class="search-results-list__job-info brand-name">A&amp;O Shearman</li>
+
+
+
+                                    
+
+                                    
+
+                                </ul>
+
+                            </div>
+
+
+
+                                <div class="search-results-list__saved-job-container">
+
+                                    <button type="button" class="js-save-job-btn search-results-list__save-job-btn" data-job-id="44657590080" data-org-id="3392" aria-describedby="job-44657590080">
+
+                                        <span class="search-results-list__save-job-txt sr-only">Save job</span>
+
+                                    </button>
+
+                                </div>
+
+                        </li>
+
+                        <li class="hide show-more-item search-results-list__item">
+
+                            <div class="search-results-list__content">
+
+                                <h3 class="search-results-list__job-title headline2">
+
+                                    <a class="search-results-list__job-link" href="/en/job/luxembourg/summer-legal-internship-may-to-september-2027/3392/44642634240" data-job-id="44642634240" id="job-44642634240">Summer legal internship - May to September 2027</a>
+
+                                </h3>
+
+
+
+                                <ul class="search-results-list__job-info-list">
+
+                                  
+
+                                  
+
+                                        <li class="search-results-list__job-info job-location">Luxembourg, Luxembourg</li>
+
+                                    
+
+                                        <li class="search-results-list__job-info brand-name">A&amp;O Shearman</li>
+
+
+
+                                    
+
+                                    
+
+                                </ul>
+
+                            </div>
+
+
+
+                                <div class="search-results-list__saved-job-container">
+
+                                    <button type="button" class="js-save-job-btn search-results-list__save-job-btn" data-job-id="44642634240" data-org-id="3392" aria-describedby="job-44642634240">
+
+                                        <span class="search-results-list__save-job-txt sr-only">Save job</span>
+
+                                    </button>
+
+                                </div>
+
+                        </li>
+
+                </ul>
+
+        <nav id="pagination-bottom"></nav>

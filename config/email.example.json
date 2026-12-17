@@ -1,0 +1,8 @@
+{
+  "smtp_host": "smtp.gmail.com",
+  "smtp_port": 587,
+  "user": "utilisateur@example.com",
+  "password": "MOT_DE_PASSE_D_APPLICATION_GMAIL_16_CARACTERES",
+  "to": "etudiant@uni.lu",
+  "subject_prefix": "[Stage LU]"
+}

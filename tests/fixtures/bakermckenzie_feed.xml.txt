@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/">
+  <channel>
+    <title>opportunities</title>
+    <description>opportunities</description>
+    <link>https://careers.bakermckenzie.com/en_US/opportunities</link>
+    <atom:link href="https://careers.bakermckenzie.com/en_US/opportunities/SearchJobs/feed/?887=9179&amp;listFilterMode=1&amp;jobRecordsPerPage=100" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Legal Traineeship Opportunities - Spontaneous Application (m/f)]]></title>
+      <description><![CDATA[ - 3652]]></description>
+      <guid isPermaLink="true">https://careers.bakermckenzie.com/opportunities/JobDetail/Legal-Traineeship-Opportunities-Spontaneous-Application-m-f/3781</guid>
+      <link>https://careers.bakermckenzie.com/opportunities/JobDetail/Legal-Traineeship-Opportunities-Spontaneous-Application-m-f/3781</link>
+      <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Lawyer Opportunities - Spontaneous Applications (m/f)]]></title>
+      <description><![CDATA[ - 3653]]></description>
+      <guid isPermaLink="true">https://careers.bakermckenzie.com/opportunities/JobDetail/Lawyer-Opportunities-Spontaneous-Applications-m-f/3782</guid>
+      <link>https://careers.bakermckenzie.com/opportunities/JobDetail/Lawyer-Opportunities-Spontaneous-Applications-m-f/3782</link>
+      <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <lastBuildDate>Mon, 05 Oct 2026 00:00:00 +0000</lastBuildDate>
+  </channel>
+</rss>

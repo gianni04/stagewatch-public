@@ -1,0 +1,65 @@
+{
+ "apiVersion": "1",
+ "jobs": [
+  {
+   "id": "c1931dd6-099b-4c59-b572-38187a46e976",
+   "title": "AML/CTF Compliance Officer ",
+   "department": "Governance, Legal & Compliance",
+   "team": "Compliance",
+   "employmentType": "FullTime",
+   "location": "Luxembourg, Luxembourg",
+   "secondaryLocations": [],
+   "publishedAt": "2026-08-31T09:39:44.905+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Hybrid",
+   "jobUrl": "https://jobs.ashbyhq.com/satispay/c1931dd6-099b-4c59-b572-38187a46e976",
+   "applyUrl": "https://jobs.ashbyhq.com/satispay/c1931dd6-099b-4c59-b572-38187a46e976/application"
+  },
+  {
+   "id": "dfa35d1d-ff75-40fb-aa00-a8380f15b5e9",
+   "title": "Head of Payment Operations",
+   "department": "Governance, Legal & Compliance",
+   "team": "Governance, Legal & Compliance",
+   "employmentType": "FullTime",
+   "location": "Luxembourg, Luxembourg",
+   "secondaryLocations": [],
+   "publishedAt": "2026-10-27T10:27:22.572+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Hybrid",
+   "jobUrl": "https://jobs.ashbyhq.com/satispay/dfa35d1d-ff75-40fb-aa00-a8380f15b5e9",
+   "applyUrl": "https://jobs.ashbyhq.com/satispay/dfa35d1d-ff75-40fb-aa00-a8380f15b5e9/application"
+  },
+  {
+   "id": "dfa1807b-5dd2-47c1-a83c-8316c2082e29",
+   "title": "People Experience & Development Intern",
+   "department": "Human Resources",
+   "team": "People Experience & Development",
+   "employmentType": "Intern",
+   "location": "Milan, Italy",
+   "secondaryLocations": [],
+   "publishedAt": "2026-11-26T10:14:11.185+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Hybrid",
+   "jobUrl": "https://jobs.ashbyhq.com/satispay/dfa1807b-5dd2-47c1-a83c-8316c2082e29",
+   "applyUrl": "https://jobs.ashbyhq.com/satispay/dfa1807b-5dd2-47c1-a83c-8316c2082e29/application"
+  },
+  {
+   "id": "aaaa1111-0000-0000-0000-000000000001",
+   "title": "Finance Intern",
+   "department": "Governance, Legal & Compliance",
+   "team": "Compliance",
+   "employmentType": "FullTime",
+   "location": "Luxembourg, Luxembourg",
+   "secondaryLocations": [],
+   "publishedAt": "2026-08-31T09:39:44.905+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Hybrid",
+   "jobUrl": "https://jobs.ashbyhq.com/satispay/aaaa1111-0000-0000-0000-000000000001",
+   "applyUrl": "https://jobs.ashbyhq.com/satispay/c1931dd6-099b-4c59-b572-38187a46e976/application"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+<html><head><title>x</title></head><body>
+<h1 class="max-w-[48rem] mt-5 first:mt-0 font-headings mt-5 text-[1.25rem] font-bold text-neon-green">Internship Tax Compliance (m/f)</h1>
+                <div class="mt-5 max-w-[48rem] text-[0.9375rem] leading-normal text-white wysiwyg">
+                                        <p>
+                                    <span class="font-bold">Luxembourg Ville</span> <br>
+                                <span>Baker Tilly Luxembourg</span>
+            </p>
+                    </div>
+</div>
+</div>
+
+        
+</body></html>

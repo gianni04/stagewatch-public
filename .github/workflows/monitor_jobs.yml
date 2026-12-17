@@ -1,0 +1,49 @@
+name: Job Offers Monitor (Telegram)
+
+on:
+  # Pas de cron : la tâche Windows JobOffersMonitor_15min fait la veille. Les deux exécutions
+  # n'ont pas le même état (banks_known.json) et envoyaient chaque nouvelle offre en double.
+  workflow_dispatch: # Déclenchement manuel (secours si le PC est éteint longtemps)
+
+permissions:
+  contents: write
+
+jobs:
+  check-offers:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+
+      - name: Create telegram config from secrets
+        env:
+          BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          mkdir -p config
+          echo "{\"bot_token\": \"$BOT_TOKEN\", \"chat_id\": \"$CHAT_ID\"}" > config/telegram.json
+
+      - name: Run monitor script
+        run: |
+          python scripts/check_all_offers.py
+
+      - name: Commit updated job state
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add config/schroders_known_jobs.json config/schroders_known_internships.json config/quintet_state.txt config/banks_known.json
+          if git diff --staged --quiet; then
+            echo "Aucun changement d'état à sauvegarder."
+          else
+            git commit -m "chore: mise à jour état des offres surveillées [skip ci]"
+            git push
+          fi

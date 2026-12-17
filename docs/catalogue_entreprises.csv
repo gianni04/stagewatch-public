@@ -1,0 +1,221 @@
+entite;categorie;url_carrieres;ats;identifiant_ats;statut;raison;offres_lu;stages_lu;date_verif
+Ares Management;fonds;https://www.ares.com/careers;Workday;aresmgmt.wd1.myworkdayjobs.com/External;ajoutee;"Source 'Ares Luxembourg' (lecteur ats_workday) ; robots Disallow /refreshFacet/ seulement";3;0;2026-12-15
+T. Rowe Price;fonds;https://www.troweprice.com/en/ch/careers;Workday;troweprice.wd5.myworkdayjobs.com/TRowePrice + TRowePriceInternational;ajoutee;"Source 'T. Rowe Price Luxembourg' ; liens Workday lus sur la page carrieres ; 0 offre LU au test";0;0;2026-12-15
+AllianceBernstein;fonds;https://www.alliancebernstein.com/corporate/en/careers.html;Workday;abglobal.wd1.myworkdayjobs.com/alliancebernsteincareers;ajoutee;"Source 'AllianceBernstein Luxembourg' ; 95 offres au catalogue, 0 LU au test";0;0;2026-12-15
+Nuveen (TIAA);fonds;https://careers.tiaa.org;Workday;tiaa.wd1.myworkdayjobs.com/Search;ajoutee;"Source 'Nuveen Luxembourg' ; offre LU : OCOO Business Analyst";1;0;2026-12-15
+Goodyear (Colmar-Berg, Dudelange);entreprise;https://corporate.goodyear.com/us/en/company/working-at-goodyear.html;Workday;goodyear.wd1.myworkdayjobs.com/GoodyearCareers;ajoutee;"Source 'Goodyear Luxembourg' ; offres LU techniques, pas de stage";2;0;2026-12-15
+Dentons Luxembourg;droit;https://careers.dentons.com/go/Opportunities-in-Luxembourg/8677702/;Workable;dentons-europe;ajoutee;"Source 'Dentons Luxembourg' ; tableau Europe, filtre LU cote code ; 0 offre LU au test";0;0;2026-12-15
+Cinven;fonds;https://www.cinven.com/careers;Pinpoint;cinven.pinpointhq.com;ajoutee;"Source 'Cinven' (flux postings.json) ; 1 offre (Francfort) au test, 0 LU";0;0;2026-12-15
+SCOR;assurance;https://www.scor.com/en/careers;Oracle HCM;fa-errt-saasfaprod1.fa.ocs.oraclecloud.com / CX_2001;ajoutee;"Source 'SCOR Luxembourg' ; catalogue non vide, 0 offre LU au test";0;0;2026-12-15
+Fanuc Europe (Contern, Echternach);entreprise;https://career.fanuc.eu/;SuccessFactors;career.fanuc.eu;ajoutee;"Source 'Fanuc Europe (Luxembourg)' ; 2 stages dont Internal Audit & Compliance";6;2;2026-12-15
+Partners Group;fonds;https://jobs.partnersgroup.com;SuccessFactors;jobs.partnersgroup.com;ajoutee;"Source 'Partners Group Luxembourg' ; www.partnersgroup.com en 403 mais jobs.partnersgroup.com libre (robots SF standard)";1;0;2026-12-15
+Avaloq;services-financiers;https://careers.smartrecruiters.com/Avaloq1;SmartRecruiters;Avaloq1;ajoutee;"Source 'Avaloq Luxembourg' ; offres LU seniors";2;0;2026-12-15
+Kuehne+Nagel (Contern);entreprise;https://jobs.kuehne-nagel.com/global/en;Phenom;jobs.kuehne-nagel.com /global/en;ajoutee;"Source 'Kuehne+Nagel Luxembourg' (nouveau lecteur ats_phenom) ; apprentissage et planification, pas de stage";2;0;2026-12-15
+NTT Data (Capellen);entreprise;https://careers.nttdata.com/global/en;Phenom;careers.nttdata.com /global/en;ajoutee;"Source 'NTT DATA Luxembourg' (ats_phenom) ; dont stage Finance/Accounting";11;4;2026-12-15
+DuPont (Contern);entreprise;https://careers.dupont.com/us/en;Phenom;careers.dupont.com /us/en;ajoutee;"Source 'DuPont Luxembourg' (ats_phenom) ; postes de site, pas de stage";3;0;2026-12-15
+Moore TK Luxembourg;audit-conseil;https://moore-tk.jobs.personio.com;Personio;moore-tk;ajoutee;"Source 'Moore TK Luxembourg' (nouveau lecteur ats_personio) ; cabinet sarrois, 1 candidature spontanee avec bureau Luxemburg";1;0;2026-12-15
+Bonn Steichen & Partners (BSP);droit;https://www.bsp.lu/lu/careers;site propre (Drupal);aucun;ajoutee;"Source 'Bonn Steichen & Partners Luxembourg' (w2a_sites) ; liste our-vacant-positions ; dont 'Intern' (droit)";4;1;2026-12-15
+OneLife;assurance;https://www.onelife.com/en/join-us;site propre (Drupal);aucun;ajoutee;"Source 'OneLife' (w2a_sites) ; liste JSON-LD de la page join-us";1;0;2026-12-15
+Franklin Templeton;fonds;https://careers.franklintempleton.com;voir source existante;registre : Franklin Templeton Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Generali Investments / Generali Luxembourg;fonds;https://www.generali-investments.com/lu/careers;voir source existante;registre : Generali Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+LALUX Assurances;assurance;https://www.lalux.lu;voir source existante;registre : LALUX Assurances;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Candriam;fonds;https://www.candriam.com;voir source existante;registre : Candriam;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Invesco;fonds;https://careers.invesco.com;voir source existante;registre : Invesco Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Wellington;fonds;https://www.wellington.com/en/careers;voir source existante;registre : Wellington Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Fidelity International;fonds;https://careers.fidelityinternational.com;voir source existante;registre : Fidelity International Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+BlackRock;fonds;https://careers.blackrock.com;voir source existante;registre : BlackRock Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Capital Group;fonds;https://www.capitalgroup.com/careers;voir source existante;registre : Capital Group Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Neuberger Berman;fonds;https://www.nb.com/en/global/careers;voir source existante;registre : Neuberger Berman Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+M&G;fonds;https://www.mandg.com/careers;voir source existante;registre : M&G Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+DWS;fonds;https://careers.dws.com;voir source existante;registre : DWS Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Swiss Life Asset Managers;fonds;https://www.swisslife-am.com;voir source existante;registre : Swiss Life Asset Managers Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Waystone;fonds;https://www.waystone.com/careers;voir source existante;registre : Waystone Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Apex Group;fonds;https://careers.apexgroup.com;voir source existante;registre : Apex Group Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Aztec Group;fonds;https://www.aztecgroup.co.uk/careers;voir source existante;registre : Aztec Group Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Alter Domus;fonds;https://alterdomus.com/careers;voir source existante;registre : Alter Domus;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Citco;fonds;https://www.citco.com/careers;voir source existante;registre : Citco Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Vistra;fonds;https://www.vistra.com/careers;voir source existante;registre : Vistra Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+IQ-EQ;fonds;https://www.iq-eq.com/careers;voir source existante;registre : IQ-EQ Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+TMF Group;fonds;https://www.tmf-group.com/en/careers;voir source existante;registre : TMF Group Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+CSC (ex-Intertrust);fonds;https://www.cscglobal.com/careers;voir source existante;registre : CSC (ex-Intertrust) Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+JTC;fonds;https://www.jtcgroup.com/careers;voir source existante;registre : JTC;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Ocorian;fonds;https://www.ocorian.com/careers;voir source existante;registre : Ocorian;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Trustmoore;fonds;https://www.trustmoore.com/careers;voir source existante;registre : Trustmoore;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Langham Hall;fonds;https://www.langhamhall.com/careers;voir source existante;registre : Langham Hall Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Blackstone;fonds;https://www.blackstone.com/careers;voir source existante;registre : Blackstone Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Apollo;fonds;https://www.apollo.com/careers;voir source existante;registre : Apollo Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Brookfield;fonds;https://www.brookfield.com/careers;voir source existante;registre : Brookfield Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Ardian;fonds;https://www.ardian.com/careers;voir source existante;registre : Ardian Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Permira;fonds;https://www.permira.com/careers;voir source existante;registre : Permira;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+EQT;fonds;https://eqtgroup.com/careers;voir source existante;registre : EQT;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Maples Group;droit;https://maples.com/en/careers;voir source existante;registre : Maples Group Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Foyer;assurance;https://www.foyer.lu;voir source existante;registre : Foyer;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Wealins;assurance;https://www.wealins.com/careers;voir source existante;registre : Wealins;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Utmost (ex-Lombard International);assurance;https://www.utmostinternational.com/careers;voir source existante;registre : Utmost (ex-Lombard International);deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Baloise Luxembourg;assurance;https://www.baloise.lu;voir source existante;registre : Baloise Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Zurich Luxembourg;assurance;https://www.zurich.lu;voir source existante;registre : Zurich Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+AXA Luxembourg;assurance;https://www.axa.lu;voir source existante;registre : AXA Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Swiss Re (iptiQ);assurance;https://careers.swissre.com;voir source existante;registre : Swiss Re Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Goldman Sachs;services-financiers;https://higher.gs.com;voir source existante;registre : Goldman Sachs Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Deloitte Luxembourg;audit-conseil;https://www2.deloitte.com/lu;voir source existante;registre : Deloitte Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+EY Luxembourg;audit-conseil;https://www.ey.com/en_lu/careers;voir source existante;registre : EY Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+KPMG Luxembourg;audit-conseil;https://kpmg.com/lu/en/home/careers.html;voir source existante;registre : KPMG Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+PwC Luxembourg;audit-conseil;https://www.pwc.lu/en/careers.html;voir source existante;registre : PwC Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+BDO Luxembourg;audit-conseil;https://www.bdo.lu/careers;voir source existante;registre : BDO Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Grant Thornton Luxembourg;audit-conseil;https://www.grantthornton.lu/careers;voir source existante;registre : Grant Thornton Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Forvis Mazars Luxembourg;audit-conseil;https://www.forvismazars.com/lu;voir source existante;registre : Forvis Mazars Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Baker Tilly Luxembourg;audit-conseil;https://www.bakertilly.lu;voir source existante;registre : Baker Tilly Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+BearingPoint Luxembourg;audit-conseil;https://www.bearingpoint.com/en-lu/careers;voir source existante;registre : BearingPoint Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Sia Partners;audit-conseil;https://www.sia-partners.com/careers;voir source existante;registre : Sia Partners;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Capgemini / Sogeti Luxembourg;audit-conseil;https://www.capgemini.com/lu-en/careers;voir source existante;registre : Capgemini / Sogeti Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Wavestone Luxembourg;audit-conseil;https://careers.smartrecruiters.com/Wavestone1;voir source existante;registre : Wavestone Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Arendt & Medernach;droit;https://www.arendt.com/careers;voir source existante;registre : Arendt;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Elvinger Hoss Prussen;droit;https://elvingerhoss.lu/careers;voir source existante;registre : Elvinger Hoss;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Linklaters Luxembourg;droit;https://careers.linklaters.com;voir source existante;registre : Linklaters Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Loyens & Loeff Luxembourg;droit;https://www.loyensloeff.com/careers;voir source existante;registre : Loyens & Loeff Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Stibbe Luxembourg;droit;https://stibbe.com/careers/luxembourg;voir source existante;registre : Stibbe Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Ogier Luxembourg;droit;https://careers.ogier.com;voir source existante;registre : Ogier Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Baker McKenzie Luxembourg;droit;https://careers.bakermckenzie.com;voir source existante;registre : Baker McKenzie Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+A&O Shearman Luxembourg;droit;https://careers.aoshearman.com;voir source existante;registre : A&O Shearman Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Amazon Luxembourg;entreprise;https://www.amazon.jobs;voir source existante;registre : Amazon Luxembourg (finance);deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+ArcelorMittal Luxembourg;entreprise;https://careers.arcelormittal.com;voir source existante;registre : ArcelorMittal Luxembourg (finance);deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Ferrero Luxembourg;entreprise;https://www.ferrerocareers.com;voir source existante;registre : Ferrero Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Tarkett;entreprise;https://careers.tarkett.com;voir source existante;registre : Tarkett Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Tenaris;entreprise;https://www.tenaris.com/en/careers;voir source existante;registre : Tenaris Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Cargolux;entreprise;https://www.cargolux.com/careers;voir source existante;registre : Cargolux;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+SES;entreprise;https://www.ses.com/careers;voir source existante;registre : SES;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+POST Luxembourg;entreprise;https://www.post.lu;voir source existante;registre : POST Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Encevo / Creos;entreprise;https://www.encevo.eu;voir source existante;registre : Encevo / Creos;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Paul Wurth;entreprise;https://www.paulwurth.com/careers;voir source existante;registre : Paul Wurth Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+LuxTrust;entreprise;https://www.luxtrust.com/careers;voir source existante;registre : LuxTrust;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+LIST;entreprise;https://www.list.lu/careers;voir source existante;registre : LIST;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Luxinnovation;entreprise;https://www.luxinnovation.lu;voir source existante;registre : Luxinnovation;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+LIH;entreprise;https://www.lih.lu/careers;voir source existante;registre : LIH (Luxembourg Institute of Health);deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+PayPal Europe;services-financiers;https://paypal.eightfold.ai;voir source existante;registre : PayPal Europe;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Mangopay;services-financiers;https://mangopay.com/careers;voir source existante;registre : Mangopay;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Satispay Europe;services-financiers;https://satispay.com/en-lu/work-at-satispay;voir source existante;registre : Satispay Europe;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+SIX (SIX Payment Services Europe);services-financiers;https://jobs.six-group.com;voir source existante;registre : SIX Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Vodafone (Procurement Company LU);entreprise;https://jobs.vodafone.com;voir source existante;registre : Vodafone Procurement Luxembourg;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+ESM (Mecanisme europeen de stabilite);institution;https://www.esm.europa.eu/careers;voir source existante;registre : ESM (Mécanisme européen de stabilité);deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Commission europeenne (Blue Book);institution;https://traineeships.ec.europa.eu;voir source existante;registre : Commission européenne (Blue Book);deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+AED (Etat);institution;https://aed.public.lu;voir source existante;registre : AED (État);deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Deutsche Boerse / Clearstream;services-financiers;https://careers.deutsche-boerse.com;voir source existante;registre : Deutsche Börse / Clearstream;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+iAgora;agregateur;https://www.iagora.com;voir source existante;registre : iAgora;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+student.lu;agregateur;https://www.student.lu;voir source existante;registre : student.lu;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+eFinancialCareers;agregateur;https://www.efinancialcareers.lu;voir source existante;registre : eFinancialCareers;deja_couverte;"Source deja au registre bank_sources (vagues precedentes) ; non relue en vague 2";n/d;n/d;2026-12-15
+Hines;fonds;https://www.hines.com/careers/locations/luxembourg;iCIMS;careers-hines.icims.com;abandonnee;"Teste KO vague 1 : 0 offre LU au catalogue iCIMS ; pas de lecteur iCIMS";0;0;2026-12-15
+Payoneer;services-financiers;https://payoneer.com/careers;Greenhouse;payoneer;abandonnee;Teste KO vague 1 : tableau Greenhouse sans offre LU;0;0;2026-12-15
+Adyen;services-financiers;https://www.adyen.com/careers;Greenhouse;adyen;abandonnee;Teste KO vague 1 : 248 offres, aucune LU (Amsterdam, Prague);0;0;2026-12-15
+Worldline;services-financiers;https://jobs.worldline.com;SuccessFactors (nouveau gabarit);jobs.worldline.com;abandonnee;KO vague 1 et 2 : liste non rendue cote serveur (lecteur SF leve : ni lignes ni message vide);n/d;n/d;2026-12-15
+Hannover Re;assurance;https://jobs.hannover-re.com;SuccessFactors (nouveau gabarit);jobs.hannover-re.com;abandonnee;"KO vague 1 et 2 : liste JS non rendue cote serveur ; candidature stage par e-mail";n/d;n/d;2026-12-15
+Munich Re;assurance;https://careers.munichre.com;Radancy;careers.munichre.com;abandonnee;Teste KO vague 1 : pas d'implantation LU, liste Europe sans offre LU;n/d;n/d;2026-12-15
+Allianz Life Luxembourg / Allianz Global Investors;assurance;https://careers.allianz.com/global/en;Phenom;careers.allianz.com /global/en;abandonnee;"Vague 1 : filtre lieu absent cote serveur ; vague 2 (lecteur Phenom) : 0 offre LU au catalogue global (1713 offres)";0;0;2026-12-15
+Citi;services-financiers;https://jobs.citi.com;propre;inconnu;abandonnee;"Teste KO vague 1 (liste non exploitable) ; banque, voir wave2-banques";n/d;n/d;2026-12-15
+Talkwalker;entreprise;https://www.talkwalker.com;Lever;talkwalker;abandonnee;Teste KO vague 1 : api.lever.co/v0/postings/talkwalker repond 404 (tableau Lever supprime);n/d;n/d;2026-12-15
+Carmignac;fonds;https://www.carmignac.com/en/about-us/careers;aucun;aucun;abandonnee;Annonces en PDF sur le site, aucun ATS ni liste lisible;n/d;n/d;2026-12-15
+CMS Luxembourg;droit;https://cms.law/en/lux/cms-job-opportunities;site propre;aucun;abandonnee;Pages statiques sans flux ni liste structuree (teste KO vague 1);n/d;n/d;2026-12-15
+RSM Luxembourg;audit-conseil;https://www.rsm.global/luxembourg/careers;site propre (Drupal);aucun;abandonnee;"Page internships : texte 'please find below our internship vacancies' sans liste rendue ; offres seulement en PDF/agregateurs";n/d;n/d;2026-12-15
+Clifford Chance Luxembourg;droit;https://jobs.cliffordchance.com/lu;portail propre;aucun;abandonnee;"robots.txt Disallow /jobs?* et liste JS ; teste KO vague 1";n/d;n/d;2026-12-15
+NautaDutilh Luxembourg;droit;https://emp.jobylon.com;Jobylon;aucun;abandonnee;"Liste Jobylon rendue en JS, robots Jobylon restrictif ; teste KO vague 1";n/d;n/d;2026-12-15
+Moore Audit S.A.;audit-conseil;https://join.com/companies/moore-audit;JOIN;moore-audit;abandonnee;"Page join.com rendue en JS (aucune liste dans le HTML) ; teste KO vague 1";n/d;n/d;2026-12-15
+Luxair;entreprise;https://www.luxair.lu;Cornerstone (csod);luxair.csod.com;abandonnee;"carrières sur luxair.csod.com (Cornerstone) : page coquille JS de 5 Ko, liste via API à jeton de session non publique ; Crawl-delay 10";n/d;n/d;2026-12-15
+CFL (Chemins de fer luxembourgeois);entreprise;https://www.jobscfl.lu/;site propre (WordPress);aucun;abandonnee;"robots.txt de jobscfl.lu : « Disallow: /*/ » (interdit tous les sous-chemins) ; offres surtout alternance";n/d;n/d;2026-12-15
+RTL Group / RTL Luxembourg;entreprise;https://www.rtl.lu/jobs;site propre;aucun;abandonnee;"rtl.lu/jobs est un agrégat Moovijob/ADEM (Moovijob exclu) ; aucune liste propre";n/d;n/d;2026-12-15
+Crowe Luxembourg;audit-conseil;https://www.crowe.com/lu/careers;aucun;aucun;abandonnee;"403 en vague 1 ; aujourd'hui 200 mais page sans liste d'offres ni ATS";n/d;n/d;2026-12-15
+optioncarriere LU;agregateur;https://www.optioncarriere.lu;agregateur;aucun;abandonnee;"Teste KO vague 1 : robots Disallow /job/ (pages offres) ; employeurs masques";n/d;n/d;2026-12-15
+ADEM JobBoard;institution;https://adem.public.lu/en/jobboard.html;portail public;aucun;abandonnee;"robots.txt bloque les robots non nommes ; URL emploi 404 ; espace connecte";n/d;n/d;2026-12-15
+EURES;institution;https://eures.europa.eu;portail UE;aucun;abandonnee;"Pas de filtre LU exploitable sans session ; non scrape";n/d;n/d;2026-12-15
+Paperjam Jobs;agregateur;https://jobs.paperjam.lu;alleyesonme.jobs;aucun;abandonnee;alleyesonme.jobs repond 429 / abandonne vague 1 (robots ou defi anti-robot);n/d;n/d;2026-12-15
+Expat.com jobs;agregateur;https://www.expat.com/en/jobs/europe/luxembourg/;agregateur;aucun;abandonnee;1 offre visible, robots Disallow nombreux chemins;n/d;n/d;2026-12-15
+ABBL job board;institution;https://www.abbl.lu/job-offer-sitemap.xml;sitemap WordPress;aucun;ajoutee;Agregateur 'ABBL (offres des banques membres)' : sitemap + fiches rendues serveur (robots.txt ouvert, pas de Crawl-delay) ; 7 offres au 2026-12-15 (Baker Tilly, ABBL), 0 stage LU;7;0;2026-12-15
+ALFI;institution;https://www.alfi.lu/en-gb/jobs;aucun;aucun;abandonnee;robots.txt Disallow / pour les robots generiques;n/d;n/d;2026-12-15
+Luxembourg for Finance;institution;https://www.luxembourgforfinance.com;aucun;aucun;abandonnee;Pas de board propre;n/d;n/d;2026-12-15
+University of Luxembourg Career Centre;institution;https://www.uni.lu/life-en/career-centre/;JobTeaser;uni-lu.jobteaser.com;abandonnee;Passe par JobTeaser (exclu);n/d;n/d;2026-12-15
+Jooble;agregateur;https://www.jooble.org;agregateur;aucun;abandonnee;Filtre LU non fonctionnel;n/d;n/d;2026-12-15
+Monster LU;agregateur;https://www.monster.lu;agregateur;aucun;abandonnee;403 (anti-robot);n/d;n/d;2026-12-15
+Careerjet LU;agregateur;https://www.careerjet.lu;agregateur;aucun;abandonnee;URL de recherche 404, non fiable;n/d;n/d;2026-12-15
+Jobfinder.lu;agregateur;https://www.jobfinder.lu;agregateur;aucun;abandonnee;Erreur de connexion;n/d;n/d;2026-12-15
+Graduateland;agregateur;https://www.graduateland.com/luxembourg/internships;agregateur;aucun;abandonnee;410 Gone;n/d;n/d;2026-12-15
+StudentJob.lu;agregateur;https://www.studentjob.lu;agregateur;aucun;abandonnee;"Serveur injoignable ; agent studentjob en cours par ailleurs";n/d;n/d;2026-12-15
+LHoFT;institution;https://www.lhoft.lu;aucun;aucun;abandonnee;Injoignable;n/d;n/d;2026-12-15
+Talent.lu;agregateur;https://www.talent.lu;inconnu;aucun;abandonnee;Contenu non recuperable;n/d;n/d;2026-12-15
+Wort.lu jobs;agregateur;https://www.wort.lu;inconnu;aucun;abandonnee;HTTP 403 (Cloudflare, anti-robot) sur wort.lu;n/d;n/d;2026-12-15
+eu-careers (EPSO);institution;https://eu-careers.europa.eu/en/job-opportunities/job-lux;propre;aucun;abandonnee;"postes par concours EPSO sans liste de stages ; l'URL carrières donne 404 puis redirige vers selection.eu-careers.europa.eu ; stages couverts par Blue Book";n/d;n/d;2026-12-15
+Cour de justice de l'UE (traineeships);institution;https://curia.europa.eu/site/jcms/d2_5152/en/traineeships;propre;aucun;abandonnee;sessions annuelles par candidature en ligne (EU CV Online), aucune liste publique d'offres;n/d;n/d;2026-12-15
+Cour des comptes europeenne (ECA);institution;https://www.eca.europa.eu;propre + eu-careers;aucun;deja_couverte;stages via la Commission européenne (Blue Book), source existante;n/d;n/d;2026-12-15
+Parlement europeen (stages Schuman);institution;https://youth.europa.eu;propre;aucun;abandonnee;candidature par session, lieux multiples, aucune liste d'offres LU;n/d;n/d;2026-12-15
+EIF (Fonds europeen d'investissement);institution;https://www.eif.org/jobs/internships/index.htm;plateforme BEI;erecruitment.eib.org;abandonnee;offres FEI publiées sur erecruitment.eib.org (plateforme commune du groupe BEI, BEI exclue);n/d;n/d;2026-12-15
+LinkedIn / Indeed / JobTeaser / moovijob / jobs.lu / Welcome to the Jungle;agregateur;-;-;-;abandonnee;Exclus par consigne (robots ou anti-robot);n/d;n/d;2026-12-15
+abrdn;fonds;https://www.aberdeeninvestments.com/en/careers;inconnu;inconnu;abandonnee;"aberdeeninvestments.com/en/careers et /en-lu/careers : 404 ; aberdeen.com/careers redirige vers l'accueil ; aucun ATS trouvé";n/d;n/d;2026-12-15
+PIMCO;fonds;https://www.pimco.com/eu/en/careers;inconnu;inconnu;abandonnee;"pimco.com/us|eu/en/careers : 404 ; careers.pimco.com : délai dépassé ; aucun ATS trouvé";n/d;n/d;2026-12-15
+Brown Brothers Harriman (BBH);fonds;https://www.bbh.com/us/en/careers.html;inconnu;inconnu;deja_couverte;offres LU lues par la source « Brown Brothers Harriman Luxembourg » (Workday bbh);n/d;n/d;2026-12-15
+Natixis Investment Managers;fonds;https://im.natixis.com/en-intl/about/open-positions;Jobvite;natixis;abandonnee;"Tableau Jobvite 'natixis' = offres US (Boston) ; lieu LU inconnu de Jobvite";0;0;2026-12-15
+Robeco;fonds;https://www.robeco.com/en-int/careers/job-openings;Workday;robeco.wd3 / robecoexternalcareers;ajoutee;"Workday robeco.wd3 / robecoexternalcareers (robots Allow /robecoexternalcareers/) ; lecture réelle OK, 0 offre LU au 15/12/2026 ; clé « Robeco Luxembourg »";0;0;2026-12-15
+Amundi;fonds;https://careers.amundi.com;inconnu;inconnu;abandonnee;Hote careers.amundi.com injoignable;n/d;n/d;2026-12-15
+Vanguard;fonds;https://www.vanguardjobs.com;propre;aucun;abandonnee;Pas d'implantation LU vue;n/d;n/d;2026-12-15
+Universal-Investment;fonds;https://www.universal-investment.com/en/careers;propre;aucun;abandonnee;"/en/careers et /en/company/careers : 404 ; aucune liste d'offres trouvée";n/d;n/d;2026-12-15
+Partners Group (portail portfolio);fonds;https://portfolio-jobs.partnersgroup.com/jobs;propre;portfolio-jobs.partnersgroup.com;abandonnee;portfolio-jobs.partnersgroup.com liste les offres des participations, pas du siège LU (déjà couvert par « Partners Group Luxembourg »);n/d;n/d;2026-12-15
+Janus Henderson;fonds;https://jobs.janushenderson.com;SuccessFactors (nouveau gabarit);career8 / Janus;abandonnee;Liste non rendue cote serveur (lecteur SF leve);n/d;n/d;2026-12-15
+Eurazeo;fonds;https://eurazeo.com/en/talents/career-opportunities;inconnu;inconnu;abandonnee;"careers.eurazeo.com injoignable ; aucune offre LU vue";n/d;n/d;2026-12-15
+CVC Capital Partners;fonds;https://www.cvc.com/about/working-at-cvc;aucun;aucun;abandonnee;page working-at-cvc sans offres ni ATS (seuls liens : portails de connexion);n/d;n/d;2026-12-15
+Carlyle;fonds;https://www.carlyle.com/careers;inconnu;inconnu;abandonnee;403 sur robots.txt et page (anti-robot);n/d;n/d;2026-12-15
+KKR;fonds;https://www.kkr.com/careers/career-opportunities;Greenhouse (embed);inconnu;abandonnee;"Embed Greenhouse sans jeton public (API boards-api 404) ; hub Dublin";n/d;n/d;2026-12-15
+AEW;fonds;https://www.aew.com/careers;inconnu;inconnu;abandonnee;Redirections sans fin (30+) : site non lisible;n/d;n/d;2026-12-15
+Patrizia;fonds;https://www.patrizia.ag/en/careers/jobs/location/luxembourg-luxembourg;site propre;patrizia.ag;abandonnee;403 (anti-robot) sur la page offres LU;n/d;n/d;2026-12-15
+FundRock Management Company;fonds;https://www.fundrock.com/careers/;inconnu;inconnu;deja_couverte;"filiale Apex : page carrières sans liste, renvoi vers apexgroup.com ; source Apex existante";n/d;n/d;2026-12-15
+Carne Group;fonds;https://www.carnegroup.com/careers;inconnu;inconnu;abandonnee;page /careers/ sans liste d'offres ni ATS (seul lien externe : fundsdata.carnegroup.com);n/d;n/d;2026-12-15
+Lemanik Asset Management;fonds;https://www.lemanikgroup.com/work-with-us/;WordPress;aucun;abandonnee;page work-with-us sans offres ni lien ATS;n/d;n/d;2026-12-15
+MDO Management Company;fonds;https://jobs.lu/MDO-Services/;jobs.lu;aucun;abandonnee;Seulement sur jobs.lu (exclu);n/d;n/d;2026-12-15
+Alma Capital;fonds;inconnu;inconnu;inconnu;abandonnee;Aucune page carrieres trouvee;n/d;n/d;2026-12-15
+Kneip;fonds;https://kneip.com;inconnu;inconnu;deja_couverte;"kneip.com redirige vers clearstream.com (Kneip, groupe Clearstream) ; source Deutsche Börse / Clearstream existante";n/d;n/d;2026-12-15
+Crestbridge;fonds;https://www.crestbridge.com/careers;UltiPro;GEN1035GENFU;abandonnee;robots.txt de recruiting.ultipro.com : Disallow /;n/d;n/d;2026-12-15
+Union Investment;fonds;https://careers.union-investment.com;inconnu;inconnu;abandonnee;Hote carrieres injoignable;n/d;n/d;2026-12-15
+Eurizon Capital;fonds;https://jobs.intesasanpaolo.com;inconnu;inconnu;abandonnee;eurizoncapital.com en 403 (anti-robot);n/d;n/d;2026-12-15
+Mediolanum International Funds;fonds;inconnu;inconnu;inconnu;abandonnee;Aucune page carrieres LU trouvee;n/d;n/d;2026-12-15
+Columbia Threadneedle Investments;fonds;https://www.columbiathreadneedle.com/en/gb/careers;inconnu;inconnu;abandonnee;"/en/gb/careers : 404 ; careers.columbiathreadneedle.com n'existe pas ; jobs.ameriprise.com : délai dépassé";n/d;n/d;2026-12-15
+Muzinich;fonds;inconnu;inconnu;inconnu;abandonnee;"Aucune page carrieres ; postes a Londres";n/d;n/d;2026-12-15
+AXA Investment Managers;fonds;https://www.axa-im.com/careers;BNP Paribas AM;inconnu;abandonnee;Redirige vers bnpparibas-am.com (BNP exclu);n/d;n/d;2026-12-15
+RBC Investor & Treasury Services;fonds;https://jobs.rbc.com;Phenom;jobs.rbc.com /ca/en;abandonnee;Lecteur Phenom : 0 offre LU au catalogue (895 offres);0;0;2026-12-15
+Link Fund Solutions;fonds;inconnu;inconnu;inconnu;abandonnee;Aucune page carrieres trouvee;n/d;n/d;2026-12-15
+Fund Channel;fonds;https://www.fund-channel.com/en/careers;inconnu;inconnu;deja_couverte;"filiale Clearstream (source Deutsche Börse / Clearstream existante) ; fund-channel.com/en/careers : 404";n/d;n/d;2026-12-15
+Fundsquare;fonds;https://www.fundsquare.net;inconnu;inconnu;abandonnee;aucune page carrières sur fundsquare.net (offres via Moovijob, exclu);n/d;n/d;2026-12-15
+Hauck & Aufhaeuser Fund Services;fonds;https://www.hauck-aufhaeuser.com;inconnu;inconnu;deja_couverte;portail carrières du groupe Hauck Aufhäuser Lampe (Guidecom), source « Hauck Aufhäuser Lampe Luxembourg » existante;n/d;n/d;2026-12-15
+Abiomis;fonds;inconnu;inconnu;inconnu;abandonnee;Employeur non confirme, annonces via agregateurs exclus;n/d;n/d;2026-12-15
+Fuchs Associes;fonds;inconnu;inconnu;inconnu;abandonnee;Aucune page propre;n/d;n/d;2026-12-15
+Cardif Lux Vie;assurance;https://group.bnpparibas/en/careers;portail BNP Paribas;inconnu;abandonnee;BNP Paribas exclu;n/d;n/d;2026-12-15
+PartnerRe;assurance;https://careers.partnerre.com;SuccessFactors (nouveau gabarit);careers.partnerre.com;abandonnee;"Liste non rendue cote serveur ; SmartRecruiters PartnerRe redirige vers le meme site";n/d;n/d;2026-12-15
+Sogecap (Sogelife LU);assurance;inconnu;inconnu;inconnu;abandonnee;Aucune page LU (groupe Societe Generale);n/d;n/d;2026-12-15
+Vitis Life;assurance;inconnu;inconnu;inconnu;abandonnee;Aucune page carrieres trouvee;n/d;n/d;2026-12-15
+Natixis Life;assurance;https://life.natixis.com;inconnu;inconnu;abandonnee;Site ancien;n/d;n/d;2026-12-15
+NN Life Luxembourg;assurance;https://www.nn-group.com/careers;portail global NN;nn-careers.com;abandonnee;"nn-careers.com : 0 mention Luxembourg sur /en/vacancies ; robots.txt interdit ?search= et /search/*/ (filtre de lieu)";n/d;n/d;2026-12-15
+Aviva;assurance;https://www.aviva.com/careers;inconnu;inconnu;abandonnee;403 (anti-robot);n/d;n/d;2026-12-15
+ATOZ;audit-conseil;https://www.atoz.lu/atoz-careers-content;site propre;aucun;abandonnee;Page carrieres sans liste d'offres (candidature en ligne);n/d;n/d;2026-12-15
+GSK Stockmann Luxembourg;droit;inconnu;inconnu;inconnu;abandonnee;Aucune page officielle LU trouvee;n/d;n/d;2026-12-15
+Simmons & Simmons Luxembourg;droit;https://www.simmons-simmons.com/en/about-us/careers/luxembourg-benefit;site propre;aucun;abandonnee;Page courte sans liste d'offres;n/d;n/d;2026-12-15
+DLA Piper Luxembourg;droit;https://careers.dlapiper.com/?geo=LU;site propre (OpenCms);careers.dlapiper.com;abandonnee;"robots.txt de careers.dlapiper.com renvoie une page HTML (non conforme) ; liste globale JSON get-jobs.json à paramètres non documentés, filtre ?geo=LU sans effet serveur";n/d;n/d;2026-12-15
+Accenture Luxembourg;audit-conseil;https://www.accenture.com/lu-en/careers;Workday;accenture.wd103.myworkdayjobs.com/AccentureCareers;ajoutee;"Workday accenture.wd103 / AccentureCareers (commit 5f97499, lecteur tolérant locationsText) ; clé « Accenture Luxembourg »";5;2;2026-12-15
+Sopra Steria Luxembourg;audit-conseil;https://careers.soprasteria.com/lu;SmartRecruiters (redirige);SopraSteria1;abandonnee;careers.smartrecruiters.com/SopraSteria1 redirige vers le site propre (liste JS);n/d;n/d;2026-12-15
+Cactus;entreprise;https://www.cactus.lu;inconnu;inconnu;abandonnee;"offres CDI/CDD/étudiants sans contrat « stage » (16 CDI, 12 CDD, 1 étudiant au 15/12/2026), candidature via Skeeled ; le compte Personio « cactus » est une société allemande";n/d;n/d;2026-12-15
+Delhaize Luxembourg;entreprise;https://www.delhaize.lu;inconnu;inconnu;abandonnee;Pas de page carrieres trouvee sur le site;n/d;n/d;2026-12-15
+Microsoft Luxembourg;entreprise;https://careers.microsoft.com;propre;aucun;abandonnee;Site JS, hors perimetre fiable;n/d;n/d;2026-12-15
+Dussmann;entreprise;https://www.dussmann.com;inconnu;inconnu;abandonnee;dussmann.com redirige vers le groupe (en.dussmann.com) : aucun lien carrières ni page LU;n/d;n/d;2026-12-15
+ISS;entreprise;https://careers.issworld.com;inconnu;inconnu;abandonnee;Hote injoignable;n/d;n/d;2026-12-15
+Sodexo;entreprise;https://jobs.sodexo.com;inconnu;inconnu;abandonnee;Hote injoignable;n/d;n/d;2026-12-15
+Auchan;entreprise;https://auchan-jobs.lu;Skeeled;auchan-jobs.lu;abandonnee;auchan-jobs.lu : application Nuxt (Skeeled) rendue en JS, aucune offre dans le HTML serveur;n/d;n/d;2026-12-15
+Husky Technologies;entreprise;https://www.husky.co;inconnu;inconnu;abandonnee;page /en/careers/ sans liste d'offres ni ATS (liens externes gpgi.com, spareparts.husky.co);n/d;n/d;2026-12-15
+Ceratizit / Plansee Group;entreprise;https://plansee-group.com/en/locations/luxembourg/mamer/students;inconnu;inconnu;abandonnee;Redirections sans fin sur ceratizit.com/career;n/d;n/d;2026-12-15
+Rotarex;entreprise;https://rotarex.com/careers;Skeeled;app.skeeled.com;abandonnee;"offres sur app.skeeled.com (JS) ; robots.txt Crawl-Delay 20";n/d;n/d;2026-12-15
+IEE;entreprise;https://iee-sensing.com/iee-jobs/;site propre;iee-sensing.com/iee-jobs/;ajoutee;"site propre iee-sensing.com/iee-jobs/ (liste HTML serveur, lieux Bissen/Echternach), lecteur sources/revoir_sites.py ; clé « IEE Luxembourg »";5;0;2026-12-15
+Aptiv;entreprise;https://www.aptiv.com/jobs;hawksearch;aptivcareers.searchapi-na.hawksearch.com;abandonnee;"liste servie par l'API hawksearch (aptivcareers.searchapi-na.hawksearch.com), service tiers non lu ; aucune offre LU sur la page";n/d;n/d;2026-12-15
+Guardian Industries;entreprise;https://careers-guardian.icims.com;iCIMS;historique;abandonnee;careers-guardian.icims.com : HTTP 404 (portail iCIMS retiré);n/d;n/d;2026-12-15
+Proximus / Telindus;entreprise;https://jobs.proximus.com;Phenom;jobs.proximus.com /be/en;abandonnee;"Phenom : 0 offre LU ; Telindus sur Recruitee = Pays-Bas";0;0;2026-12-15
+Orange Luxembourg;entreprise;https://orange.jobs/gb/en;Phenom;orange.jobs /gb/en;abandonnee;Phenom : 0 offre LU au test;0;0;2026-12-15
+Tango;entreprise;https://www.tango.lu/en/jobs;Cornerstone;proximus.csod.com;abandonnee;Portail Cornerstone rendu en JS;n/d;n/d;2026-12-15
+Rakuten;entreprise;https://global.rakuten.com/corp/careers;inconnu;inconnu;deja_couverte;offres LU lues par la source « Rakuten Europe Bank » (Workday rakuten.wd1 / RakutenEurope);n/d;n/d;2026-12-15
+eBay;entreprise;https://careers.ebayinc.com;inconnu;inconnu;abandonnee;403 (anti-robot);n/d;n/d;2026-12-15
+Coca-Cola European Partners;entreprise;https://www.ccep.jobs;propre;aucun;abandonnee;Aucune offre LU ciblee;n/d;n/d;2026-12-15
+Elis;entreprise;https://www.elis.com;inconnu;inconnu;abandonnee;Pas de cible LU confirmee;n/d;n/d;2026-12-15
+Revolut;services-financiers;https://www.revolut.com/careers;propre;aucun;abandonnee;Programmes globaux, pas d'offre LU;n/d;n/d;2026-12-15
+Temenos;services-financiers;https://www.temenos.com/about-us/careers;propre;aucun;abandonnee;Postes LU via tiers uniquement;n/d;n/d;2026-12-15
+Banking Circle;services-financiers;https://www.bankingcircle.com;HR-Manager;candidate.hr-manager.net;abandonnee;offres sur candidate.hr-manager.net (robots.txt : « Disallow: / », seul /ApplicationInit.aspx? autorisé);n/d;n/d;2026-12-15
+Nexi;services-financiers;https://www.nexigroup.com/en/people/careers/;propre;aucun;abandonnee;Aucune offre LU;n/d;n/d;2026-12-15

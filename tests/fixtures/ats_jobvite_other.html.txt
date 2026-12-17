@@ -1,0 +1,49 @@
+<section id="jobList"><ul class="jv-job-list jv-search-list"><li class="job-item">
+			<a href="/maplesgroup/job/oAtbBfwz" class="flex-row flex-m-space-between flex-c-center">
+				<span>
+					<div class="jv-job-list-name w-100">
+						Accounts Assistant
+					</div>
+					<div class="jv-job-list-location">
+
+        
+            Cayman Islands,
+            Cayman Islands
+        
+					</div>
+				</span>
+				<span class="flex-col flex-center ml-auto"><i class="fas fa-angle-right"></i></span>
+			</a>
+		</li><li class="job-item">
+			<a href="/maplesgroup/job/ooktufwp" class="flex-row flex-m-space-between flex-c-center">
+				<span>
+					<div class="jv-job-list-name w-100">
+						Administrator/Senior Administrator
+					</div>
+					<div class="jv-job-list-location">
+
+        
+            Singapore,
+            Singapore
+        
+					</div>
+				</span>
+				<span class="flex-col flex-center ml-auto"><i class="fas fa-angle-right"></i></span>
+			</a>
+		</li><li class="job-item">
+			<a href="/maplesgroup/job/olp9Bfwe" class="flex-row flex-m-space-between flex-c-center">
+				<span>
+					<div class="jv-job-list-name w-100">
+						AEOI Analyst
+					</div>
+					<div class="jv-job-list-location">
+
+        
+            Manila,
+            Metro Manila
+        
+					</div>
+				</span>
+				<span class="flex-col flex-center ml-auto"><i class="fas fa-angle-right"></i></span>
+			</a>
+		</li></ul></section>

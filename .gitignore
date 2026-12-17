@@ -1,0 +1,57 @@
+# Secrets et configuration sensible
+config/telegram.json
+*.env
+.env*
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Node & API Anything
+node_modules/
+api-anything/
+
+# Fichiers volumineux ou temporaires
+*.pdf
+*.html
+*.log
+downloads/
+graphify-out/
+job_offers_data/
+professors_data/
+job_search_graph/
+.gstack/
+.unlazy/
+.agents/
+
+# Fichiers temporaires de scripts
+detect*.py
+merge*.py
+step*.py
+fetch_schroders.py
+prompt_for_subagent.txt
+
+# Lettres générées, logs et offset du listener Telegram
+letters/
+logs/
+config/telegram_offset.txt
+config/cover_letter_context.md
+
+# État local du bot (santé des sources, cache des fiches, fichiers mis en quarantaine)
+config/email.json
+config/source_health.json
+config/detail_cache.json
+config/*.corrupt-*
+*.tmp
+config/schroders_scan_state.json
+config/banks_known.json.bak
+config/robots_cache.json
+logs/check_all_offers.lock
+config/edr_scan_state.json
+config/edr_known_internships.json
+config/scope_dropped.json
+config/prepub_alerted.json
+config/lazard_scan_state.json
+config/lazard_known_internships.json
+config/alerted_keys.json
+config/alerted_keys.json.bak

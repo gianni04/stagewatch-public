@@ -1,0 +1,200 @@
+<div data-total-results="20" data-total-pages="2" data-current-page="2"></div>
+<ul id="search-results-jobs" class="search-results-list__list" data-results-count="19">
+
+
+
+                        <li class=" search-results-list__item">
+
+                            <div class="search-results-list__content">
+
+                                <h3 class="search-results-list__job-title headline2">
+
+                                    <a class="search-results-list__job-link" href="/en/job/luxembourg/experienced-tax-lawyer/3392/45622085952" data-job-id="45622085952" id="job-45622085952">Experienced Tax Lawyer</a>
+
+                                </h3>
+
+
+
+                                <ul class="search-results-list__job-info-list">
+
+                                  
+
+                                  
+
+                                        <li class="search-results-list__job-info job-location">Luxembourg, Luxembourg</li>
+
+                                    
+
+                                        <li class="search-results-list__job-info brand-name">A&amp;O Shearman</li>
+
+
+
+                                    
+
+                                    
+
+                                </ul>
+
+                            </div>
+
+
+
+                                <div class="search-results-list__saved-job-container">
+
+                                    <button type="button" class="js-save-job-btn search-results-list__save-job-btn" data-job-id="45622085952" data-org-id="3392" aria-describedby="job-45622085952">
+
+                                        <span class="search-results-list__save-job-txt sr-only">Save job</span>
+
+                                    </button>
+
+                                </div>
+
+                        </li>
+
+                        <li class=" search-results-list__item">
+
+                            <div class="search-results-list__content">
+
+                                <h3 class="search-results-list__job-title headline2">
+
+                                    <a class="search-results-list__job-link" href="/en/job/luxembourg/senior-m-and-a-lawyer-m-f-x/3392/36989644608" data-job-id="36989644608" id="job-36989644608">Senior M&amp;A lawyer (m/f/x)</a>
+
+                                </h3>
+
+
+
+                                <ul class="search-results-list__job-info-list">
+
+                                  
+
+                                  
+
+                                        <li class="search-results-list__job-info job-location">Luxembourg, Luxembourg</li>
+
+                                    
+
+                                        <li class="search-results-list__job-info brand-name">A&amp;O Shearman</li>
+
+
+
+                                    
+
+                                    
+
+                                </ul>
+
+                            </div>
+
+
+
+                                <div class="search-results-list__saved-job-container">
+
+                                    <button type="button" class="js-save-job-btn search-results-list__save-job-btn" data-job-id="36989644608" data-org-id="3392" aria-describedby="job-36989644608">
+
+                                        <span class="search-results-list__save-job-txt sr-only">Save job</span>
+
+                                    </button>
+
+                                </div>
+
+                        </li>
+
+                        <li class=" search-results-list__item">
+
+                            <div class="search-results-list__content">
+
+                                <h3 class="search-results-list__job-title headline2">
+
+                                    <a class="search-results-list__job-link" href="/en/job/luxembourg/legal-personal-assistant/3392/46019037120" data-job-id="46019037120" id="job-46019037120">Legal Personal Assistant</a>
+
+                                </h3>
+
+
+
+                                <ul class="search-results-list__job-info-list">
+
+                                  
+
+                                  
+
+                                        <li class="search-results-list__job-info job-location">Luxembourg, Luxembourg</li>
+
+                                    
+
+                                        <li class="search-results-list__job-info brand-name">A&amp;O Shearman</li>
+
+
+
+                                    
+
+                                    
+
+                                </ul>
+
+                            </div>
+
+
+
+                                <div class="search-results-list__saved-job-container">
+
+                                    <button type="button" class="js-save-job-btn search-results-list__save-job-btn" data-job-id="46019037120" data-org-id="3392" aria-describedby="job-46019037120">
+
+                                        <span class="search-results-list__save-job-txt sr-only">Save job</span>
+
+                                    </button>
+
+                                </div>
+
+                        </li>
+
+                        <li class=" search-results-list__item">
+
+                            <div class="search-results-list__content">
+
+                                <h3 class="search-results-list__job-title headline2">
+
+                                    <a class="search-results-list__job-link" href="/en/job/luxembourg/associate-in-corporate-m-and-a/3392/44420580544" data-job-id="44420580544" id="job-44420580544">Associate in Corporate M&amp;A</a>
+
+                                </h3>
+
+
+
+                                <ul class="search-results-list__job-info-list">
+
+                                  
+
+                                  
+
+                                        <li class="search-results-list__job-info job-location">Luxembourg, Luxembourg</li>
+
+                                    
+
+                                        <li class="search-results-list__job-info brand-name">A&amp;O Shearman</li>
+
+
+
+                                    
+
+                                    
+
+                                </ul>
+
+                            </div>
+
+
+
+                                <div class="search-results-list__saved-job-container">
+
+                                    <button type="button" class="js-save-job-btn search-results-list__save-job-btn" data-job-id="44420580544" data-org-id="3392" aria-describedby="job-44420580544">
+
+                                        <span class="search-results-list__save-job-txt sr-only">Save job</span>
+
+                                    </button>
+
+                                </div>
+
+                        </li>
+
+                </ul>
+
+        <nav id="pagination-bottom"></nav>
